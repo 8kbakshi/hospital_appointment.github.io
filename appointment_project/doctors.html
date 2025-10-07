@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors - Hospital Check-Up</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1 class="animated-text">Our Doctors</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#services"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="doctors.html"><i class="fas fa-user-md"></i> Doctors</a></li>
+                <li><a href="appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="feedback.html"><i class="fas fa-comments"></i> Feedback</a></li>
+                <li><a href="emergency.html"><i class="fas fa-ambulance"></i> Emergency Services</a></li>
+                <li><a href="news.html"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="patientaccount.html"><i class="fas fa-user"></i> Patient Account</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="doctors">
+            <h2 class="animated-text">Meet Our Doctors</h2>
+            <p class="animated-text">Our team of experienced doctors is here to provide you with the best medical care.</p>
+            <input type="text" id="search-bar" placeholder="Search for a doctor..." onkeyup="searchDoctors()">
+            <ul id="recommendations"></ul>
+            <ul id="doctor-list">
+                <li class="doctor-profile">
+                    <img src="images/aditi ahuja.jpg" alt="Dr. John Doe">
+                    <h3>Dr. Aditi mehta</h3>
+                    <p>Cardiologist</p>
+                </li>
+                <li class="doctor-profile">
+                    <img src="images/maya yadav.jpeg" alt="Dr. Jane Smith">
+                    <h3>Dr. maya yadav</h3>
+                    <p>Pediatrician</p>
+                </li>
+                <li class="doctor-profile">
+                    <img src="images/male dr 2.jpg" alt="Dr. Emily Johnson">
+                    <h3>Dr. Ayush jain</h3>
+                    <p>Orthopedic Surgeon</p>
+                </li>
+                <li class="doctor-profile">
+                    <img src="images/male dr.jpg" alt="Dr. Michael Brown">
+                    <h3>Dr. arjun Bose</h3>
+                    <p>General Practitioner</p>
+                </li>
+            </ul>
+            
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Hospital Check-Up. All rights reserved.</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

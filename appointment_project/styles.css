@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #7b4343;
+    background-image: url('images/background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+header {
+    background-color: rgba(16, 2, 88, 0.8);
+    color: rgb(238, 232, 232);
+    text-decoration-color: #003366;
+    padding: 1em 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(217, 207, 207, 0.1);
+    animation: slideInDown 1s ease-in-out;
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 1em;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcccb;
+}
+
+nav ul li a i {
+    margin-right: 0.5em;
+}
+
+main {
+    padding: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+section {
+    margin-bottom: 2em;
+    background-color: white;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 1s ease-in-out;
+}
+
+section img {
+    border-radius: 8px;
+    margin-top: 1em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    margin-bottom: 1em;
+    padding: 0.5em;
+    border: 1px solid #630975;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #800000;
+}
+
+form button {
+    padding: 0.5em;
+    background-color: #800000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #660000;
+}
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+    animation: slideInUp 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animated-text {
+    animation: fadeIn 2s ease-in-out;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    background-image: url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 4em 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1.5s ease-in-out;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero h2, .hero p {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #080930;
+    text-align: center;
+}
+
+#testimonials {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+.testimonial {
+    margin-bottom: 1.5em;
+}
+
+#cta {
+    background-color: #800000;
+    color: white;
+    text-align: center;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 0.5em 1em;
+    background-color: #003366;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #000000;
+}
+
+#search-bar {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.doctor-profile {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5em;
+}
+
+.doctor-profile img {
+    border-radius: 50%;
+    margin-right: 1em;
+    width: 80px;
+    height: 80px;
+}
+
+.doctor-profile h3 {
+    margin: 0;
+}
+
+.doctor-profile p {
+    margin: 0;
+    color: #666;
+}
+
+#mission, #vision, #values {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+#values ul {
+    list-style: none;
+    padding: 0;
+}
+
+#values ul li {
+    margin-bottom: 0.5em;
+}
+
+.about-section {
+    margin-bottom: 2em;
+    padding: 2em;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+}
+
+.about-image {
+    border-radius: 8px;
+    margin-right: 2em;
+    width: 50%;
+}
+
+.about-text {
+    width: 50%;
+}
+
+#news {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+.news-item {
+    margin-bottom: 1.5em;
+}
+
+#gallery {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.gallery-item {
+    flex: 1 1 calc(33.333% - 1em);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.highlight-section {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+#benefits {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+#benefits ul {
+    list-style: none;
+    padding: 0;
+}
+
+#benefits ul li {
+    margin-bottom: 0.5em;
+}
+
+#application-form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+#job-application-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#job-application-form label {
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+#job-application-form input {
+    margin-bottom: 1em;
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+#job-application-form input:focus {
+    border-color: #800000;
+}
+
+#job-application-form button {
+    padding: 0.5em;
+    background-color: #800000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#job-application-form button:hover {
+    background-color: #660000;
+}
+
+#recommendations {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    max-height: 150px;
+    overflow-y: auto;
+    position: absolute;
+    width: 100%;
+    z-index: 1000;
+}
+
+#recommendations li {
+    padding: 0.5em;
+    cursor: pointer;
+}
+
+#recommendations li:hover {
+    background-color: #f0f0f0;
+}
+
+#login, #register {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+#login-form, #register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#login-form label, #register-form label {
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+#login-form input, #register-form input {
+    margin-bottom: 1em;
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+#login-form input:focus, #register-form input:focus {
+    border-color: #800000;
+}
+
+#login-form button, #register-form button {
+    padding: 0.5em;
+    background-color: #800000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#login-form button:hover, #register-form button:hover {
+    background-color: #660000;
+}
+
+#patient-info img {
+    display: block; /* Centers the image when combined with margin auto */
+    margin: 0 auto 1em; /* Centers the image and adds spacing below */
+    width: 150px; /* Sets a fixed width for the photo */
+    height: 150px; /* Ensures the photo is square */
+    border-radius: 50%; /* Makes the photo circular */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    border: 3px solid #800000; /* Adds a border matching the theme color */
+    object-fit: cover; /* Ensures the image scales properly within the circle */
+}

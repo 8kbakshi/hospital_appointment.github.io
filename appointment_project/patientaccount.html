@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Account - Hospital Check-Up</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1 class="animated-text" style="text-align: center;">Patient Account</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#services"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="doctors.html"><i class="fas fa-user-md"></i> Doctors</a></li>
+                <li><a href="appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="feedback.html"><i class="fas fa-comments"></i> Feedback</a></li>
+                <li><a href="emergency.html"><i class="fas fa-ambulance"></i> Emergency Services</a></li>
+                <li><a href="news.html"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="patientaccount.html"><i class="fas fa-user"></i> Patient Account</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="patient-info" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Patient Information</h2>
+            <div style="text-align: center;">
+                <img src="images/ayush.jpg" alt="Patient Photo" style="width: 150px; height: 150px; border-radius: 50%; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin-bottom: 1em;">
+            </div>
+            
+        </section>
+        <section id="patient-info" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Patient Information</h2>
+            <p><strong>Name:</strong> ayushman khurana</p>
+            <p><strong>Email:</strong> ayushman2345@gmail.com </p>
+            <p><strong>Phone:</strong> 987653922</p>
+        </section>
+        <section id="patient-history" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Medical History</h2>
+            <ul>
+                <li>23-01-2025: General Check-Up</li>
+                <li>20-12-2024: Blood Test</li>
+                <li>20-11-2025: X-Ray</li>
+                <li>22-10-2025: Vaccination</li>
+            </ul>
+        </section>
+        <section id="patient-appointments" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Upcoming Appointments</h2>
+            <ul>
+                <li>27-02-2025: Dental Check-Up</li>
+                <li>6-03-2025: Eye Examination</li>
+            </ul>
+        </section>
+        <section id="patient-prescriptions" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Prescriptions</h2>
+            <ul>
+                <li>23-01-2025: Amoxicillin 500mg</li>
+                <li>20-12-2025: Ibuprofen 200mg</li>
+                <li>2-11-2025: Paracetamol 500mg</li>
+            </ul>
+        </section>
+        <section id="patient-billing" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Billing Information</h2>
+            <ul>
+                <li>2024-01-15: General Check-Up -rs 1000</li>
+                <li>2025-12-10: Blood Test -rs 500</li>
+                <li>2025-11-05: X-Ray -rs 2000</li>
+            </ul>
+        </section>
+        <section id="patient-messages" class="highlight-section">
+            <h2 class="animated-text" style="text-align: center;">Messages</h2>
+            <div class="message">
+                <p><strong>From:</strong> Dr. virat kohli</p>
+                <p><strong>Date:</strong> 5-08-2025</p>
+                <p><strong>Message:</strong> Your test results are normal. Please continue with your current medication.</p>
+            </div>
+            <div class="message">
+                <p><strong>From:</strong> dr. Manpreet kour</p>
+                <p><strong>Date:</strong>  4/6/2025</p>
+                <p><strong>Message:</strong> Please schedule a follow-up appointment for your dental check-up.</p>
+            </div>
+            <form id="message-form">
+                <label for="message-to">To:</label>
+                <input type="text" id="message-to" name="message-to" required>
+                <label for="message-content">Message:</label>
+                <textarea id="message-content" name="message-content" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Hospital Check-Up. All rights reserved.</p>
+    </footer>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
